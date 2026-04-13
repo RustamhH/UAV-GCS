@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|UAV.GCS.Simulator\\UAV.GCS.Simulator.csproj|d:\\rustam.hasanli\\downloads\\uav-gcs-starter\\uav.gcs.simulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|UAV.GCS.Simulator\\UAV.GCS.Simulator.csproj|solutionrelative:uav.gcs.simulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|d:\\rustam.hasanli\\downloads\\uav-gcs-starter\\uav.gcs.app\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|solutionrelative:uav.gcs.app\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|d:\\rustam.hasanli\\downloads\\uav-gcs-starter\\uav.gcs.app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|solutionrelative:uav.gcs.app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|d:\\rustam.hasanli\\downloads\\uav-gcs-starter\\uav.gcs.app\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|solutionrelative:uav.gcs.app\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|d:\\rustam.hasanli\\downloads\\uav-gcs-starter\\uav.gcs.app\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|solutionrelative:uav.gcs.app\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|d:\\rustam.hasanli\\downloads\\uav-gcs-starter\\uav.gcs.app\\services\\telemetryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|solutionrelative:uav.gcs.app\\services\\telemetryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|d:\\rustam.hasanli\\downloads\\uav-gcs-starter\\uav.gcs.app\\models\\telemetrydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|solutionrelative:uav.gcs.app\\models\\telemetrydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|d:\\rustam.hasanli\\downloads\\uav-gcs-starter\\uav.gcs.app\\models\\missionlogentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|solutionrelative:uav.gcs.app\\models\\missionlogentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|d:\\rustam.hasanli\\downloads\\uav-gcs-starter\\uav.gcs.app\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|UAV.GCS.App\\UAV.GCS.App.csproj|solutionrelative:uav.gcs.app\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TelemetryData.cs",
+              "DocumentMoniker": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Models\\TelemetryData.cs",
+              "RelativeDocumentMoniker": "UAV.GCS.App\\Models\\TelemetryData.cs",
+              "ToolTip": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Models\\TelemetryData.cs",
+              "RelativeToolTip": "UAV.GCS.App\\Models\\TelemetryData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:06:19.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TelemetryService.cs",
+              "DocumentMoniker": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Services\\TelemetryService.cs",
+              "RelativeDocumentMoniker": "UAV.GCS.App\\Services\\TelemetryService.cs",
+              "ToolTip": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Services\\TelemetryService.cs",
+              "RelativeToolTip": "UAV.GCS.App\\Services\\TelemetryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:06:27.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "UAV.GCS.App\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "UAV.GCS.App\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAmwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:06:38.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "UAV.GCS.App\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "UAV.GCS.App\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:06:57.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\App.xaml",
+              "RelativeDocumentMoniker": "UAV.GCS.App\\App.xaml",
+              "ToolTip": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\App.xaml",
+              "RelativeToolTip": "UAV.GCS.App\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T13:08:05.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "UAV.GCS.App\\Views\\MainWindow.xaml",
+              "ToolTip": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "UAV.GCS.App\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-10T13:07:37.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.Simulator\\Program.cs",
+              "RelativeDocumentMoniker": "UAV.GCS.Simulator\\Program.cs",
+              "ToolTip": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.Simulator\\Program.cs",
+              "RelativeToolTip": "UAV.GCS.Simulator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:07:03.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MissionLogEntry.cs",
+              "DocumentMoniker": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Models\\MissionLogEntry.cs",
+              "RelativeDocumentMoniker": "UAV.GCS.App\\Models\\MissionLogEntry.cs",
+              "ToolTip": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Models\\MissionLogEntry.cs",
+              "RelativeToolTip": "UAV.GCS.App\\Models\\MissionLogEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:06:16.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "UAV.GCS.App\\Commands\\RelayCommand.cs",
+              "ToolTip": "D:\\Rustam.Hasanli\\Downloads\\UAV-GCS-Starter\\UAV.GCS.App\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "UAV.GCS.App\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T13:06:01.479Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

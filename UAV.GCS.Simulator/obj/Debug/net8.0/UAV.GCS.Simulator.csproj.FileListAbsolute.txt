@@ -1,0 +1,14 @@
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\bin\Debug\net8.0\UAV.GCS.Simulator.exe
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\bin\Debug\net8.0\UAV.GCS.Simulator.deps.json
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\bin\Debug\net8.0\UAV.GCS.Simulator.runtimeconfig.json
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\bin\Debug\net8.0\UAV.GCS.Simulator.dll
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\bin\Debug\net8.0\UAV.GCS.Simulator.pdb
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\obj\Debug\net8.0\UAV.GCS.Simulator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\obj\Debug\net8.0\UAV.GCS.Simulator.AssemblyInfoInputs.cache
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\obj\Debug\net8.0\UAV.GCS.Simulator.AssemblyInfo.cs
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\obj\Debug\net8.0\UAV.GCS.Simulator.csproj.CoreCompileInputs.cache
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\obj\Debug\net8.0\UAV.GCS.Simulator.dll
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\obj\Debug\net8.0\refint\UAV.GCS.Simulator.dll
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\obj\Debug\net8.0\UAV.GCS.Simulator.pdb
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\obj\Debug\net8.0\UAV.GCS.Simulator.genruntimeconfig.cache
+D:\Rustam.Hasanli\Downloads\UAV-GCS-Starter\UAV.GCS.Simulator\obj\Debug\net8.0\ref\UAV.GCS.Simulator.dll
